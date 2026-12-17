@@ -12,4 +12,6 @@ Consulta [QRStudioPro-vDesktop](https://github.com/PowerSyntax/QRStudioPro-vDesk
 
 [0BSD](LICENSE). Puedes usar, modificar y redistribuir el código sin obligación de atribución.
 
-Este repositorio documenta el proyecto; el código de la aplicación web aún no está incluido en los archivos verificados.
+## Código fuente
+
+La aplicación web está disponible en [QRStudioPro.html](QRStudioPro.html). Descarga el archivo y ábrelo en tu navegador; algunos recursos pueden requerir Internet.
